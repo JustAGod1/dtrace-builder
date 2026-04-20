@@ -1,0 +1,7 @@
+dtrace/
+dist/
+toolchain/
+*.tar
+*.tar.gz
+*.tar.xz
+*.tar.bz2
